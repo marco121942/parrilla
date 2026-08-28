@@ -157,7 +157,7 @@ onUnmounted(() => {
         <!-- Separador vertical -->
         <div class="h-5 w-[1px] bg-red-900/60"></div>
         <!-- Ubicación -->
-        <a href="https://maps.google.com/?q=Jr.+Alejandro+O.+Deustua+356,+El+Tambo,+Huancayo" target="_blank"
+        <a href="https://maps.google.com/?q=Jr.+Huiracocha+1417,+Jesus+Maria,+Lima" target="_blank"
            class="flex items-center gap-2.5 hover:opacity-80 transition">
           <!-- Pin de Ubicación SVG -->
           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24"
@@ -166,7 +166,7 @@ onUnmounted(() => {
                   d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
           </svg>
-          <span class="text-white">Jr. Alejandro O. Deustua 356 - Huancayo</span>
+          <span class="text-white">Jr. Huiracocha 1417 - Jesús María, Lima</span>
         </a>
       </div>
 
@@ -579,7 +579,7 @@ onUnmounted(() => {
 
             <!-- Botón 3: Cómo Llegar -->
             <a
-                href="https://maps.google.com/?q=Jr.+Alejandro+O.+Deustua+356,+El+Tambo,+Huancayo"
+                href="https://maps.google.com/?q=Jr.+Huiracocha+1417,+Jesus+Maria,+Lima"
                 target="_blank"
                 class="w-full sm:w-auto bg-[#6a0d0d] hover:bg-red-800 border border-red-900/50 rounded-lg px-6 py-3 flex items-center justify-center gap-2.5 text-xs font-black uppercase text-white shadow-lg transition duration-300 whitespace-nowrap"
             >
@@ -750,8 +750,8 @@ onUnmounted(() => {
                 </div>
                 <div>
                   <h4 class="text-[10px] font-black uppercase text-neutral-500 tracking-widest">Nuestra Dirección</h4>
-                  <p class="text-xs text-white font-bold mt-1">Jr. Alejandro O. Deustua 356</p>
-                  <p class="text-[10px] text-neutral-400">Huancayo, Peru, 12001</p>
+                  <p class="text-xs text-white font-bold mt-1">Jr. Huiracocha 1417</p>
+                  <p class="text-[10px] text-neutral-400">Jesús María, Lima, Peru</p>
                 </div>
               </div>
 
@@ -793,7 +793,7 @@ onUnmounted(() => {
 
             <!-- Botón de apertura directa -->
             <a
-                href="https://maps.google.com/?q=Jr.+Alejandro+O.+Deustua+356,+El+Tambo,+Huancayo"
+                href="https://maps.google.com/?q=Jr.+Huiracocha+1417,+Jesus+Maria,+Lima"
                 target="_blank"
                 class="inline-flex items-center gap-2 bg-[#6a0d0d] hover:bg-red-800 border border-red-900/50 rounded-lg px-5 py-2.5 text-[10px] font-black uppercase text-white shadow-lg transition duration-300 mt-8"
             >
@@ -811,7 +811,7 @@ onUnmounted(() => {
           <div
               class="lg:col-span-3 w-full h-[320px] md:h-[420px] border border-red-950/30 bg-neutral-950/40 rounded-3xl p-2 shadow-2xl relative">
             <iframe
-                src="https://maps.google.com/maps?q=Jr.%20Alejandro%20O.%20Deustua%20356,%20El%20Tambo,%20Huancayo&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Jr.%20Huiracocha%201417,%20Jes%C3%BAs%20Mar%C3%ADa,%20Lima,%20Peru&t=&z=17&ie=UTF8&iwloc=&output=embed"
                 class="w-full h-full rounded-2xl select-none"
                 style="border: 0; filter: invert(90%) hue-rotate(180deg) grayscale(100%) contrast(120%);"
                 allowfullscreen="true"
